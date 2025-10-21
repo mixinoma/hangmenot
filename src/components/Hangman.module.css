@@ -1,0 +1,88 @@
+.container {
+  position: relative;
+}
+.hanger {
+  height: 5rem;
+  width: 1rem;
+  background-color: black;
+  position: absolute;
+  top: 0;
+  right: 0;
+}
+.anchor {
+  height: 1rem;
+  width: 25rem;
+  background-color: black;
+  margin-left: 12rem;
+}
+.pole {
+  height: 40rem;
+  width: 1rem;
+  background-color: black;
+  margin-left: 12rem;
+}
+.base {
+  height: 1rem;
+  width: 25rem;
+  background-color: black;
+}
+
+.head {
+  width: 5rem;
+  height: 5rem;
+  border-radius: 100%;
+  border: 1rem solid black;
+  position: absolute;
+  top: 5rem;
+  right: -3rem;
+}
+
+.body {
+  width: 1rem;
+  height: 10rem;
+  background-color: black;
+  position: absolute;
+  top: 12rem;
+  right: 0;
+}
+
+.lhand {
+  width: 10rem;
+  height: 1rem;
+  background-color: black;
+  position: absolute;
+  top: 15rem;
+  right: 1rem;
+  rotate: 30deg;
+  transform-origin: right bottom;
+}
+.lleg {
+  width: 10rem;
+  height: 1rem;
+  background-color: black;
+  position: absolute;
+  top: 21rem;
+  right: 1rem;
+  rotate: -30deg;
+  transform-origin: top right;
+}
+.rhand {
+  width: 10rem;
+  height: 1rem;
+  background-color: black;
+  position: absolute;
+  top: 15rem;
+  right: -10rem;
+  rotate: -30deg;
+  transform-origin: left bottom;
+}
+.rleg {
+  width: 10rem;
+  height: 1rem;
+  background-color: black;
+  position: absolute;
+  top: 21rem;
+  right: -10rem;
+  rotate: 30deg;
+  transform-origin: top left;
+}
