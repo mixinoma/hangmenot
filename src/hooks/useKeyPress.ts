@@ -1,19 +1,18 @@
-import { useCallback, useEffect, useState } from "react";
+import { useCallback, useEffect } from "react";
 import words from "../words.json";
+import useLocalStorage from "./useLocalStorage";
 
 export default function useKeyPress() {
-  const [wordToGuess, setWordToGuess] = useState<string>(() => {
-    return words[Math.floor(Math.random() * words.length)];
-  });
-  const [guessedLetters, setGuessedLetters] = useState<string[]>([]);
+  const { guessedLetters, setGuessedLetters, setWordToGuess, wordToGuess } =
+    useLocalStorage();
 
   const incorrectGuesses = guessedLetters.filter(
-    (word) => !wordToGuess.includes(word)
+    (word) => !wordToGuess?.includes(word)
   );
   const isLoser = incorrectGuesses.length >= 6;
   const isWinner = wordToGuess
-    .split("")
-    .every((letter) => guessedLetters.includes(letter));
+    ?.split("")
+    ?.every((letter) => guessedLetters.includes(letter));
   const addGuessedLetter = useCallback(
     (key: string) => {
       if (guessedLetters.includes(key)) return;
