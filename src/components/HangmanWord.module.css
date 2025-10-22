@@ -1,0 +1,26 @@
+.container {
+  display: flex;
+  gap: 0.25em;
+  font-size: 6rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  font-family: monospace;
+}
+
+.wordStyleBorder {
+  border-bottom: 0.1em solid black;
+}
+
+.hidden {
+  visibility: hidden;
+}
+.visible {
+  visibility: visible;
+}
+
+.revealWrong {
+  color: red;
+}
+.revealRight {
+  color: black;
+}
